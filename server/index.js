@@ -1,6 +1,7 @@
 const express = require("express");
 const app = express();
 const mongoose = require("mongoose");
+const cors = require("cors");
 require("dotenv").config();
 
 // Import
@@ -12,6 +13,7 @@ const DB_URI = process.env.DB_URI;
 
 // Middleware
 app.use(express.json());
+app.use(cors());
 
 // MongoDB Connection
 mongoose
